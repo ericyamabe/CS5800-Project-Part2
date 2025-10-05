@@ -1,0 +1,24 @@
+@startuml
+'https://plantuml.com/activity-diagram-beta
+
+start
+
+
+:Home Page;
+
+:Events Page;
+
+if (Another action) then (Yes)
+split
+    :Log Food;
+split again
+    :Log Event;
+end split
+:View Events;
+else (No)
+:Home Page;
+endif
+
+stop
+
+@enduml

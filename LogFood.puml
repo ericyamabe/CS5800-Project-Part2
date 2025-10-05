@@ -1,0 +1,20 @@
+@startuml
+'https://plantuml.com/activity-diagram-beta
+
+start
+
+:Home Page;
+
+if(New Food Item) then (yes)
+:New Food Item Form;
+endif
+
+:Food Log Form;
+
+:Event Log Form;
+
+:Events Page;
+
+stop
+
+@enduml

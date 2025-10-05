@@ -1,0 +1,34 @@
+@startuml
+'https://plantuml.com/sequence-diagram
+
+autonumber
+
+== Login ==
+
+User -> Login: Authentication Request
+Login --> User: Authentication Response
+
+== Home ==
+User -> Home
+
+== Log Meal ==
+Home -> LogMeal
+LogMeal -> CreateFood
+CreateFood -> LogMeal
+LogMeal -> LogEvent
+LogEvent -> LogMeal
+LogMeal -> Home
+
+== Log Event ==
+Home -> LogEvent
+LogEvent -> Home
+
+== View Event ==
+Home -> ViewEvent
+ViewEvent -> Home
+
+== Logout ==
+Home -> Logout
+Logout -> Login
+
+@enduml

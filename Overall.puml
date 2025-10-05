@@ -1,0 +1,22 @@
+@startuml
+
+start
+:Login;
+repeat
+repeat while (Successful Login?) is (No) not (Yes)
+
+:Home Page;
+repeat
+split
+    :Log Food;
+split again
+    :Log Event;
+split again
+    :View Events;
+end split
+repeat while (Another Action) is (Yes) not (No)
+:Logout;
+
+stop
+
+@enduml

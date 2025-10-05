@@ -1,0 +1,20 @@
+@startuml
+'https://plantuml.com/activity-diagram-beta
+
+start
+
+:Home Page;
+
+:New Event Form;
+
+:Save;
+
+if(from New Event Form) then (yes)
+:New Event Form;
+else (No)
+:View Events;
+endif
+
+stop
+
+@enduml

@@ -1,0 +1,60 @@
+@startuml
+'https://plantuml.com/class-diagram
+
+class User {
+    + userId
+    + name
+    + username
+    + password
+}
+
+class Login {
+    +getUsername()
+    +getPassword()
+}
+
+class Registration {
+    + setName()
+    + setUsername()
+    + setPassword()
+}
+
+class Meal {
+    + mealId
+    + name
+    + userId
+    + createNew()
+    + select()
+}
+
+class Food {
+    + foodId
+    + name
+    + userId
+    + mealId
+    + createNew()
+    + select()
+}
+
+class Events {
+    + eventId
+    + name
+    + userId
+    + mealId
+    + createEvent()
+    + selectEvent()
+}
+
+Events <-- User
+Events <-- Food
+Events <-- Meal
+Food <-- Meal
+Meal <-- User
+Meal <-- Food
+Meal <-- Events
+User <-- Login
+User <-- Registration
+User <-- Meal
+User <-- Events
+
+@enduml

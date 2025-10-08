@@ -5,15 +5,17 @@ start
 
 :Home Page;
 
-if(New Food Item) then (yes)
+if(New Food Item) then (Yes)
 :New Food Item Form;
 endif
 
 :Food Log Form;
 
+if(Associate Event Question) then (Yes)
 :Event Log Form;
+endif
 
-:Events Page;
+:Home Page;
 
 stop
 
